@@ -1,0 +1,15 @@
+/* Header */
+.header{
+    align-items: center;
+}
+.h1{
+    font-size: 250px;
+    text-align: center;
+    animation: fadein 3s ease-in-out forwards;
+    opacity: 0;
+    background-color: gray;
+}
+@keyframes fadein{
+    from{opacity: 0; transform: translateY(70px);}
+    to{opacity: 1; transform: translateY(0);}
+}
